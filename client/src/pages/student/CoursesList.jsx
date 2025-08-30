@@ -26,16 +26,16 @@ const CoursesList = () => {
 	}, [allCourses, input]);
 	return (
 		<>
-			<div className="relative md:px-36 px-8 pt-20 text-left">
+			<div className="relative md:px-36 px-8 pt-20 text-left bg-white dark:bg-gray-900 min-h-screen">
 				<div className="flex md:flex-row flex-col gap-6 items-start justify-between w-full">
 					<div>
-						<h1 className="text-4xl font-semibold text-gray-800">
+						<h1 className="text-4xl font-semibold text-gray-800 dark:text-gray-100">
 							Course List
 						</h1>
-						<p className="text-gray-500">
+						<p className="text-gray-500 dark:text-gray-400">
 							<span
 								onClick={() => navigate("/")}
-								className="text-blue-600 cursor-pointer"
+								className="text-blue-600 cursor-pointer dark:text-blue-400"
 							>
 								Home{" "}
 							</span>{" "}
@@ -45,12 +45,17 @@ const CoursesList = () => {
 					<SearchBar data={input} />
 				</div>
 
-        {
-          input && <div className="inline-flex items-center gap-4 px-4 py-2 border mt-8 -mb-8 text-gray-600">
-            <p>{input}</p>
-            <img src={assets.cross_icon} alt="cross_icon"  className="cursor-pointer" onClick={()=> navigate('/course-list')}/>
-          </div>
-        }
+				{input && (
+					<div className="inline-flex items-center gap-4 px-4 py-2 border mt-8 -mb-8 text-gray-600 dark:text-gray-300 dark:border-gray-700">
+						<p>{input}</p>
+						<img
+							src={assets.cross_icon}
+							alt="cross_icon"
+							className="cursor-pointer"
+							onClick={() => navigate("/course-list")}
+						/>
+					</div>
+				)}
 
 				<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 my-16 gap-3 px-2 md:p-0">
 					{filteredCourse.map((course, index) => (
@@ -58,9 +63,10 @@ const CoursesList = () => {
 					))}
 				</div>
 			</div>
-      <Footer/>
+			<Footer />
 		</>
 	);
+
 };
 
 export default CoursesList;

@@ -8,19 +8,20 @@ import Footer from '../../components/student/Footer'
 import Logger from '../../components/Logger'
 
  const Home = () => {
-  return (
-    <div className='flex flex-col items-center space-y-7 text-center'>
-      <Hero/>
-      <div className="block sm:hidden ">
-					<Logger/>
-			</div>
-      <Companies/>
-      <CoursesSection/>
-      <TestimonialsSection/>
-      <CallToAction/>
-      <Footer/>
+return (
+  <div className='flex flex-col items-center space-y-7 text-center bg-white dark:bg-gray-900 dark:text-gray-100 min-h-screen'>
+    <Hero/>
+    <div className="block sm:hidden">
+      <Logger/>
     </div>
-  )
+    <Companies/>
+    <CoursesSection/>
+    <TestimonialsSection/>
+    <CallToAction/>
+    <Footer/>
+  </div>
+)
+
 }
 
 export default  Home 

@@ -9,7 +9,18 @@ const Navbar = () => {
 	return (
 		<div className="flex items-center justify-between px-4 md:px-8 border-b border-gray-500 py-3">
 			<Link to="/">
-				<img src={assets.logo} alt="logo" className="w-28 lg:w-32" />
+				 <img
+				  onClick={() => navigate('/')}
+				  src={assets.logo}
+				  alt="Logo"
+				  className="w-40 sm:w-40 lg:w-44 h-auto cursor-pointer hidden dark:block"
+				/>
+				<img
+				  onClick={() => navigate('/')}
+				  src={assets.logo_dark}
+				  alt="Logo Dark"
+				  className="w-40 sm:w-40 lg:w-44 h-auto cursor-pointer dark:hidden"
+				/>
 			</Link>
 
 			<div className="flex items-center gap-5 text-gray-500 relative">

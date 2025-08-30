@@ -16,6 +16,7 @@ import "quill/dist/quill.snow.css";
 import { ToastContainer } from 'react-toastify';
 import About from './components/About'
 import ContactForm from './components/ContactForm'
+import Chatbot from './pages/chatbot/index'
 
 
 const App = () => {
@@ -49,8 +50,10 @@ const App = () => {
             <Route path='my-courses' element={<MyCourses />} />
             <Route path='student-enrolled' element={<StudentsEnrolled />} />
         </Route>
+        
 
       </Routes>
+      <Chatbot />
     </div>
   )
 }
