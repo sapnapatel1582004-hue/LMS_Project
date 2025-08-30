@@ -131,6 +131,7 @@ export const AppContextProvider = (props)=>{
     const fetchUserEnrolledCourses = async () => {
         try {
             const token = await getToken();
+            console.log('token',token)
             const response = await axios.get(backendUrl + "/api/user/enrolled-courses", {
                 headers: { Authorization: `Bearer ${token}` }
             });
